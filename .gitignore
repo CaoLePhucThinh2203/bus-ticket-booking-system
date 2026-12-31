@@ -1,0 +1,24 @@
+# Java, Maven
+target/
+*.class
+
+# Mật khẩu và cấu hình riêng của từng máy: không bao giờ đưa lên
+.env
+.env.*
+application-local.yml
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Node
+node_modules/
+
+# File tạm của Windows, macOS, Office
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.log
+*.tmp

@@ -1,0 +1,10 @@
+# Giữ kiểu xuống dòng giống nhau trên mọi máy
+* text=auto
+mvnw text eol=lf
+*.cmd text eol=crlf
+
+*.png binary
+*.webp binary
+*.docx binary
+*.pdf binary
+*.mpp binary
