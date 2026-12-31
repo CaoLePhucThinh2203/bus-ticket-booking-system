@@ -1,6 +1,7 @@
 # BTBS: Bus Ticket Booking System
 
-Hệ thống đặt vé xe khách. Hành khách và nhân viên quầy tìm chuyến, chọn ghế trên sơ đồ, thanh toán giả lập và nhận vé có mã QR. Quản trị viên quản lý tuyến, chuyến và vé đã đặt. Mục tiêu chính: **không bán trùng ghế**, kể cả khi nhiều người đặt cùng lúc.
++ Hệ thống đặt vé xe khách. Hành khách và nhân viên quầy tìm chuyến, chọn ghế trên sơ đồ, thanh toán giả lập và nhận vé có mã QR. Quản trị viên quản lý tuyến, chuyến và vé đã đặt. 
++ Mục tiêu chính: **không bán trùng ghế**, kể cả khi nhiều người đặt cùng lúc.
 
 Đồ án môn System Engineering Project (SEB32018), nhóm 3, VNUK.
 
@@ -35,5 +36,3 @@ Java 17, Spring Boot, MySQL 8, Maven.
 | 2 | 12/01 – 04/02/2027 | Giữ ghế, thanh toán, vé |
 | 3 | 05/02 – 02/03/2027 | Quản trị, kiểm thử |
 | Phát hành | 04/03 – 17/03/2027 | Demo, bàn giao |
-
-Muốn đóng góp thì đọc [CONTRIBUTING.md](CONTRIBUTING.md) trước.
