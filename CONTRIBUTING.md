@@ -23,11 +23,3 @@ Không push thẳng vào `main`, trừ lần đầu tạo khung thư mục.
 Bắt đầu bằng mã thẻ: `SCRUM-20 Thêm API tìm chuyến`. Mỗi commit một việc.
 
 Ghi đúng việc đã làm. Phần ghép từ bản của người khác thì ghi rõ, ví dụ `SCRUM-20 Ghép bản của Thịnh, đã đọc và chạy test`.
-
-## Không đưa lên
-
-Repo này công khai, ai cũng xem được:
-
-- Mật khẩu, khóa API, file `.env`
-- Số điện thoại và email cá nhân
-- File cài đặt, file nén, thư mục `target/`
